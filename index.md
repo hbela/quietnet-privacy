@@ -14,6 +14,8 @@ QuietNet is a DNS firewall that runs on your device. It blocks connections to kn
 
 **In short:** QuietNet has no accounts, no analytics, no advertising, and no QuietNet server. Your DNS history, settings and statistics stay on your device. The only network traffic QuietNet itself creates is (1) forwarding the DNS lookups it does not block to a public DNS resolver and (2) downloading public blocklists.
 
+For a plain-language walkthrough, with ways to check it yourself, see [How QuietNet works](https://hbela.github.io/quietnet-privacy/how-it-works/).
+
 ## 1. How QuietNet works
 
 QuietNet uses Android's VPN feature (`VpnService`) to create a local, on-device VPN. Only DNS lookups (the step where an app asks "what is the address of example.com?") are routed through it. All other traffic, including the content of your web pages and apps, goes over your normal connection and is never seen, inspected or proxied by QuietNet.
