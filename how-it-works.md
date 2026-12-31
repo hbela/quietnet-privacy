@@ -53,7 +53,7 @@ All of this is in QuietNet's private storage, which other apps can't read. **And
 - No analytics, crash reporting, advertising or tracking code
 - No server: there's nowhere for your data to be uploaded, sold or leaked from
 - No reading of your traffic: it never sees page content, messages, passwords or app data
-- No selling or sharing of anything, because it never collects anything
+- No selling your data, and no QuietNet server that receives it
 
 ## Check it yourself
 
